@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credits - MusGenStudio guide</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html" class=cur aria-current=page>Credits</a></div></nav></aside>
+<main>
+<article>
+<h1>Credits</h1>
+
+<p class="lead">The tools, data and editions this guide is made from, and their terms.</p>
+<h2>Sound</h2>
+<ul>
+<li><a href="https://www.modartt.com/pianoteq" target="_blank" rel="noopener">Pianoteq</a> (Modartt): every sound example in this guide was rendered with it, under the project's fixed render settings.</li>
+<li><a href="https://www.fluidsynth.org/" target="_blank" rel="noopener">FluidSynth</a> and the MuseScore General soundfont: the Studio's quick previews when you play search results.</li>
+<li><a href="https://ffmpeg.org/" target="_blank" rel="noopener">FFmpeg</a>: the MP3 files.</li>
+</ul>
+<h2>Scores</h2>
+<ul>
+<li><a href="https://www.verovio.org/" target="_blank" rel="noopener">Verovio</a>: the score lane in the Studio.</li>
+<li><a href="https://musescore.org/" target="_blank" rel="noopener">MuseScore</a>: the engraving of the four reference passages, and the Studio's MusicXML conversions.</li>
+<li>The reference passages were entered by hand from these public-domain editions, found on <a href="https://imslp.org/" target="_blank" rel="noopener">IMSLP</a>:
+<ul>
+<li>Chopin, Ballade No. 4, Op. 52: <em>Friedrich Chopin's Werke</em>, Band I, Leipzig: Breitkopf &amp; Härtel, [1878] (IMSLP #113142).</li>
+<li>Chopin, Nocturnes Op. 32: <em>Friedrich Chopin's Werke</em>, Band IV, Leipzig: Breitkopf &amp; Härtel, [1878] (IMSLP #114000).</li>
+<li>Chopin, Fantaisie-Impromptu Op. 66: <em>Friedrich Chopin's Werke</em>, Band XIII, Leipzig: Breitkopf &amp; Härtel, 1880 (IMSLP #139195).</li>
+<li>Adolf Jensen, <em>Eroticon</em> Op. 44: Berlin: Hermann Erler, [1873] (IMSLP #195498).</li>
+</ul></li>
+</ul>
+<h2>Data</h2>
+<ul>
+<li><em>September</em> (tours 1 and the view pages): the performance comes from <a href="https://zenodo.org/records/19186016" target="_blank" rel="noopener">PianoCoRe</a> (a transcription from the Aria-MIDI collection), and the labels from <a href="https://github.com/DCMLab/tchaikovsky_seasons" target="_blank" rel="noopener">DCML's annotated edition of <em>The Seasons</em></a>; both CC BY-NC-SA 4.0.</li>
+<li>The melody searches run on the project's library of solo piano performances (326,895 MIDI files, from public datasets and the project's own transcriptions). The guide shows no music from it except, in some screenshots, the notes of a matched passage.</li>
+</ul>
+<h2>The project's models</h2>
+<ul>
+<li>The generated pieces come from the project's own music model; the melody finder, the melody searches and the library index they read are the project's own tools.</li>
+<li>Transcriptions of audio use Aria-AMT, ByteDance's piano transcription and Transkun, as the Studio's ReadMe describes.</li>
+</ul>
+
+</article>
+<nav class="pn" aria-label="Previous and next page"><a href="reading.html"><span>Previous</span>Read more</a><span></span></nav>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
+</main>
+<div class="lb" hidden><img alt=""><button type="button">Close</button></div>
+<script src="js/guide.js"></script>
+</body>
+</html>

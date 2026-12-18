@@ -8,12 +8,12 @@
 </head>
 <body>
 <button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
-<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html" class=cur aria-current=page>How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a></div></nav></aside>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html" class=cur aria-current=page>How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
 <main>
 <article>
 <h1>How the views can mislead</h1>
 
-<p class="lead">Ten habits that keep you out of trouble.</p>
+<p class="lead">Sixteen habits that keep you out of trouble: ten for the views, six for the melody tools.</p>
 <ol>
 <li><strong>Check the aspect.</strong> M, T, N and R all show the aspect in the box. "No return" in harmony may be a clear return in texture.</li>
 <li><strong>Each row, its own scale.</strong> In the stack, and per row in novelty, heights are relative to that row. Never compare across rows.</li>
@@ -25,6 +25,15 @@
 <li><strong>Tempo lines lie by factors.</strong> Read the picture. The estimate cannot see above 200 BPM.</li>
 <li><strong>One number repeats by chance.</strong> Dynamics and loudness have one value per moment; their stripes and thumbnails mean less.</li>
 <li><strong>It is all seen through a transcription and one piano.</strong> Wrong notes, pedal times and a single preset shape every view.</li>
+</ol>
+<h2>With the melody tools</h2>
+<ol start="11">
+<li><strong>A wrong line makes every search wrong.</strong> The searches read only the melody finder's line. If the tune is in an inner voice, or the line jumps between voices, correct it first (<a href="melody.html">The melody line</a>).</li>
+<li><strong>The fast searches miss paraphrase.</strong> They find a tune whose intervals return exactly, even five times faster. A melody with a few notes changed or inserted can go unfound, however close it sounds (<a href="tour-chopin.html">Tour 4</a>). Nothing found is not proof of nothing there.</li>
+<li><strong>Common material is not a relative.</strong> A scale, an arpeggio or a cadence formula matches hundreds of works. A long list of matches on such a figure says the figure is common, not that the piece borrowed it.</li>
+<li><strong>Counts can be inflated by names.</strong> One work can appear under two catalogue names (a set and its numbered piece, or a provisional and an approved name). It is then counted twice, in a list, in <em>Most represented composers</em> and in the heatmap. And a performance the library cannot name (its composer known, its piece not) is listed as a work of its own, under a code in place of a title, so several performances of one piece can count as several works.</li>
+<li><strong>A merged list can hide a window's match.</strong> In Tier 2, a strong match from one window can sit low in the merged list. Read each window's own list.</li>
+<li><strong>A resemblance is not proof of influence.</strong> Two passages can share a figure by chance, by style or by a common model. Keep apart how strong the resemblance is, how sure the catalogue name is, and whether the file was in the model's training data.</li>
 </ol>
 <aside class="try"><strong>And then.</strong> When a view and your ear disagree, trust neither too quickly. Look at the raw aspect, listen again, and write down what you heard before you change a lever.</aside>
 <h2>The default settings used in all pictures</h2>
@@ -39,7 +48,7 @@
 
 </article>
 <nav class="pn" aria-label="Previous and next page"><a href="lines.html"><span>Previous</span>Every line, dot and colour</a><a class="r" href="glossary.html"><span>Next</span>Words</a></nav>
-<footer>Made from MusGenStudio's own drawing code, 23 November 2026. The pictures show the real program's views; the numbers are the program's.</footer>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
 </main>
 <div class="lb" hidden><img alt=""><button type="button">Close</button></div>
 <script src="js/guide.js"></script>

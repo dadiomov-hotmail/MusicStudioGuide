@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tier 2 and the rankings - MusGenStudio guide</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html" class=cur aria-current=page>Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
+<main>
+<article>
+<h1>Tier 2 and the rankings</h1>
+
+<p class="lead">Tier 2 is the deep search. It aligns your passage with every one of the 326,895 files, window by window, with no shortcut. It takes minutes, so use it on the one moment you care about.</p>
+<h2>Settings</h2>
+<ul>
+<li><strong>Window and step</strong>, above the roll: 10 s and 5 s by default; a window from 1 to 20 s. A longer selection is cut into overlapping windows, the last one ending at the selection's end.</li>
+<li><strong>Works per window</strong>: each window keeps only its most likely works, ten by default, and drops the rest. Only those are shown and merged.</li>
+<li><strong>The window selector</strong>, in the results: <em>All windows (merged)</em>, or one window's own list.</li>
+<li><strong>Merged works</strong>: type a number and press <kbd>Enter</kbd> to lengthen the merged list. Hover a merged work to see which windows found it.</li>
+<li><strong>Equal split</strong>: see below. <em>Close rhythm only</em> starts unticked here, unlike in the fast searches.</li>
+<li>A window searched once is not searched again: its ranking is saved and reused.</li>
+</ul>
+<figure><div class="shot"><img src="img/ui_tier2.jpg" width="1254" height="627" loading="lazy" alt="Tier 2 on the same 10 seconds: one window, ten works."><svg class="lead-l" viewBox="0 0 1254 627" aria-hidden="true"><g class="o"><path d="M830 98 L790 132" /><circle cx="790" cy="132" r="4.8"/><path d="M685 120 L645 154" /><circle cx="645" cy="154" r="4.8"/><path d="M945 120 L905 154" /><circle cx="905" cy="154" r="4.8"/><path d="M840 228 L800 262" /><circle cx="800" cy="262" r="4.8"/><path d="M780 348 L740 382" /><circle cx="740" cy="382" r="4.8"/></g><g><path d="M830 98 L790 132" /><circle cx="790" cy="132" r="4.8"/><path d="M685 120 L645 154" /><circle cx="645" cy="154" r="4.8"/><path d="M945 120 L905 154" /><circle cx="905" cy="154" r="4.8"/><path d="M840 228 L800 262" /><circle cx="800" cy="262" r="4.8"/><path d="M780 348 L740 382" /><circle cx="740" cy="382" r="4.8"/></g></svg><span class="pin" style="left:66.19%;top:15.56%">1</span><span class="pin" style="left:54.62%;top:19.07%">2</span><span class="pin" style="left:75.36%;top:19.07%">3</span><span class="pin" style="left:66.98%;top:36.29%">4</span><span class="pin" style="left:62.20%;top:55.43%">5</span></div><figcaption>Tier 2 on the same 10 seconds: one window, ten works. <button class="pinbtn" type="button">hide numbers</button></figcaption><ol class="pinkey"><li><strong>How deep it went</strong>: works per window, and how many candidate windows were aligned (about 30 million here).</li><li><strong>Equal split</strong>: half of each window's places to each ranking.</li><li><strong>Close rhythm only</strong>: unticked by default in Tier 2.</li><li><strong>The ranked works</strong>, each with its best clip.</li><li><strong>Two scores</strong> for the selected clip: the original score and the turn evidence.</li></ol></figure>
+
+<h2>The rankings, and which to start with</h2>
+<p>Tier 2 ranks its candidates in two ways. <strong>Original</strong> favours agreement across the whole passage. <strong>Distinctive turn</strong> favours an unusual shared turn over a long run of ordinary notes. <strong>Equal split</strong> gives half of each window's places to each.</p>
+<p>In December 2026 the project's researcher judged 127 pairs blind, from 18 openings of generated pieces, each pair with one of four words (<a href="listening.html">Listening to relatives</a>). Neither challenger beat Original by the rules fixed beforehand. Counted over all 18 openings, as a description only:</p>
+<div class="tw"><table><thead><tr><th>Ranking</th><th>Judged relatives or shared figures in the first ten (of 34)</th><th>Common-material near misses in the first five (of 19)</th></tr></thead><tbody>
+<tr><td>Original</td><td>19</td><td>15</td></tr>
+<tr><td>Distinctive turn</td><td>17</td><td>8</td></tr>
+<tr><td>Equal split</td><td>24</td><td>19</td></tr>
+</tbody></table></div>
+<p><strong>So:</strong> start with <strong>Original</strong>. Open <strong>Equal split</strong> for the widest listening list: it shows the most relatives, and also the most common material. <strong>Distinctive turn</strong> is the list least crowded with common material, but it missed relatives that Original found. On 18 openings no ranking is reliably better.</p>
+
+<h2>Reading the lists</h2>
+<ul>
+<li><strong>Read each window's list, not only the merged one.</strong> A strong match found by one window can sit low in the merge.</li>
+<li><strong>To isolate a turn, try a shorter window</strong> (6 s, step 4 s). In Tour 4, a Chopin theme that no ten-work list showed at 10 seconds came first at 6.</li>
+<li>Expect common material near the top: scales and arpeggios match many works. Name what you hear before you count it.</li>
+</ul>
+<h2>Cost</h2>
+<p>One 10-second window took about 2¾ minutes on the project's main computer (160 to 172 seconds, nothing else running). A 30-second selection at 10 s / 5 s is five windows: about a quarter of an hour.</p>
+
+</article>
+<nav class="pn" aria-label="Previous and next page"><a href="relatives.html"><span>Previous</span>Find melodic relatives and Focused search</a><a class="r" href="heatmap.html"><span>Next</span>The composer heatmap</a></nav>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
+</main>
+<div class="lb" hidden><img alt=""><button type="button">Close</button></div>
+<script src="js/guide.js"></script>
+</body>
+</html>

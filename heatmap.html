@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The composer heatmap - MusGenStudio guide</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html" class=cur aria-current=page>The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
+<main>
+<article>
+<h1>The composer heatmap</h1>
+
+<p class="lead">The heatmap answers: where in the piece do matches cluster, and with whose works? It runs the fast search on every window of the whole saved melody and counts the matching works per composer.</p>
+<p><em>Composer heatmap...</em>, on a melody node, asks for a window width and a step in whole seconds (30 and 10 by default). The last window may be shorter. Each cell counts the library works by one composer that match in that window, each work once. The eight composers with the highest totals are shown. Hover a cell for its exact span and count; click it to select that window on the roll and cue playback there; <kbd>Space</kbd> plays.</p>
+<figure><div class="shot"><img src="img/m_heatmap.png" width="1050" height="994" loading="lazy" alt="Generated piece 2-p5_09, 30 s windows every 10 s, with the melody overlay above the map (a screenshot of the running program). The rows, top to bottom: Liszt (23 in all), Chopin (16), Revutsky (4), Lehár (3), Rachmaninoff (3), Debussy, Schubert and Fauré (2 each)."><svg class="lead-l" viewBox="0 0 1050 994" aria-hidden="true"><g class="o"><path d="M154 820 L121 849" /><circle cx="121" cy="849" r="4.0"/><path d="M739 820 L706 849" /><circle cx="706" cy="849" r="4.0"/><path d="M938 839 L905 868" /><circle cx="905" cy="868" r="4.0"/><path d="M265 839 L232 868" /><circle cx="232" cy="868" r="4.0"/></g><g><path d="M154 820 L121 849" /><circle cx="121" cy="849" r="4.0"/><path d="M739 820 L706 849" /><circle cx="706" cy="849" r="4.0"/><path d="M938 839 L905 868" /><circle cx="905" cy="868" r="4.0"/><path d="M265 839 L232 868" /><circle cx="232" cy="868" r="4.0"/></g></svg><span class="pin" style="left:14.71%;top:82.51%">1</span><span class="pin" style="left:70.42%;top:82.51%">2</span><span class="pin" style="left:89.38%;top:84.42%">3</span><span class="pin" style="left:25.28%;top:84.42%">4</span></div><figcaption>Generated piece 2-p5_09, 30 s windows every 10 s, with the melody overlay above the map (a screenshot of the running program). The rows, top to bottom: Liszt (23 in all), Chopin (16), Revutsky (4), Lehár (3), Rachmaninoff (3), Debussy, Schubert and Fauré (2 each). <button class="pinbtn" type="button">hide numbers</button></figcaption><ol class="pinkey"><li><strong>The composers</strong>, with each one’s total over all windows. Names are shown as the library spells them, so some are in lower case.</li><li><strong>The darkest cell</strong>: six Liszt works match in the window 1:10–1:40.</li><li><strong>Chopin</strong> is present in the second half, two or three works per window.</li><li><strong>The first window, 0:00–0:30, is empty</strong>: the fast search finds no named composer there. Yet that is where the researcher heard Chopin (Tour 4).</li></ol></figure>
+<div class="tw"><table class="key"><thead><tr><th>Looks like</th><th>What it is</th><th>How to read and use it</th></tr></thead><tbody><tr><td><svg class="sw" viewBox="0 0 48 20" style="background:#fafafa" aria-hidden="true"><rect x="2" y="3" width="44" height="14" fill="#bde0ea"/></svg></td><td>Light blue</td><td>Few matching works.</td></tr><tr><td><svg class="sw" viewBox="0 0 48 20" style="background:#fafafa" aria-hidden="true"><rect x="2" y="3" width="44" height="14" fill="#194a88"/></svg></td><td>Dark blue</td><td>The most in this map. The number is the count.</td></tr><tr><td><svg class="sw" viewBox="0 0 48 20" style="background:#fafafa" aria-hidden="true"><rect x="2" y="3" width="44" height="14" fill="#f1f5f8"/></svg></td><td>Almost white</td><td>None.</td></tr></tbody></table></div>
+<h2>How to read it</h2>
+<ul>
+<li><strong>Counts are leads, not evidence.</strong> A single convincing match matters more than a high count. A rare composer with one match can be the best lead on the map.</li>
+<li>Neighbouring cells overlap, so one turn can light several of them.</li>
+<li>It is built from the fast search, so it shares its blind spot: a paraphrase does not light a cell.</li>
+<li>Catalogue names can inflate a count (one work under two names).</li>
+</ul>
+<p><strong>Cost:</strong> about 10 seconds for this 2¼-minute piece at 30 s / 10 s, about 20 at 10 s / 5 s.</p>
+
+</article>
+<nav class="pn" aria-label="Previous and next page"><a href="tier2.html"><span>Previous</span>Tier 2 and the rankings</a><a class="r" href="listening.html"><span>Next</span>Listening to relatives</a></nav>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
+</main>
+<div class="lb" hidden><img alt=""><button type="button">Close</button></div>
+<script src="js/guide.js"></script>
+</body>
+</html>

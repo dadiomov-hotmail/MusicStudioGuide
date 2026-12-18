@@ -8,13 +8,13 @@
 </head>
 <body>
 <button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
-<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html" class=cur aria-current=page>Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a></div></nav></aside>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html" class=cur aria-current=page>Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
 <main>
 <article>
 <h1>Start here</h1>
 
 <p class="lead">The Studio shows one piece of music in many ways. Each view answers a different question. This guide says which question, how to read every line, dot and colour, and where a view can mislead you.</p>
-<p>If you have twenty minutes, take <a href="tour-september.html">the first tour</a>: one real piece, eight views, in order. Then <a href="tour-generated.html">the second</a>: a generated piece, the same questions. If you only want to know what some line means, go to <a href="lines.html">Every line, dot and colour</a>.</p>
+<p>If you have twenty minutes, take <a href="tour-september.html">the first tour</a>: one real piece, eight views, in order. Then <a href="tour-generated.html">the second</a>: a generated piece, the same questions. <a href="tour-motif.html">The third</a> is a generated piece where no section returns, only a short idea. <a href="tour-chopin.html">The fourth</a> takes a generated piece that sounded like Chopin through the melody tools. If you only want to know what some line means, go to <a href="lines.html">Every line, dot and colour</a>.</p>
 
 <h2>Which view answers which question</h2>
 <div class="tw"><table><thead><tr><th>You wonder</th><th>Open</th><th>Key</th></tr></thead><tbody>
@@ -26,7 +26,9 @@
 <tr><td>Which section, repeated, best explains the piece?</td><td><a href="scape.html">Scape plot and thumbnail</a></td><td><kbd>T</kbd></td></tr>
 <tr><td>Where does something change?</td><td><a href="novelty.html">Novelty</a></td><td><kbd>N</kbd></td></tr>
 <tr><td>Change of <em>what</em>: harmony, sound, loudness, tempo?</td><td><a href="stack.html">Aspect stack</a></td><td><kbd>K</kbd></td></tr>
-<tr><td>How do two pieces compare?</td><td><a href="ab.html">A/B</a></td><td><kbd>Tab</kbd></td></tr>
+<tr><td>How do two pieces compare?</td><td><a href="ab.html">A/B</a></td><td><kbd>Tab</kbd> <kbd>A</kbd> <kbd>B</kbd></td></tr>
+<tr><td>Which notes are the melody?</td><td><a href="melody.html">The melody line</a></td><td><kbd>L</kbd></td></tr>
+<tr><td>Does this melody come from somewhere?</td><td><a href="melody.html#path">The path through the melody tools</a>, then <a href="tour-chopin.html">Tour 4</a></td><td>(a melody node)</td></tr>
 </tbody></table></div>
 
 <h2>The views</h2>
@@ -42,20 +44,35 @@
 <a href="ab.html"><span class="th" style="background-image:url(img/ui_ab.jpg)"></span><b>A/B comparison</b><i>Two pieces on one time axis</i></a>
 </div>
 
-<h2>The three pieces used here</h2>
+<h2>Melody and relatives</h2>
+<p>New in this edition. The Studio can find the melody line of a piece and look for melodies like it in a library of about 327,000 piano performances.</p>
+<div class="cards">
+<a href="melody.html"><span class="th" style="background-image:url(img/m_overlay.png)"></span><b>The melody line</b><i>The finder’s line, its colours, and how to correct it</i></a>
+<a href="relatives.html"><span class="th" style="background-image:url(img/ui_melody.jpg)"></span><b>Find melodic relatives and Focused search</b><i>The fast searches: seconds</i></a>
+<a href="tier2.html"><span class="th" style="background-image:url(img/m_overlay_whole.png)"></span><b>Tier 2 and the rankings</b><i>The deep search: minutes</i></a>
+<a href="heatmap.html"><span class="th" style="background-image:url(img/m_heatmap.png)"></span><b>The composer heatmap</b><i>Where, and with whom, matches cluster</i></a>
+<a href="listening.html"><span class="th" style="background-image:url(img/sc_chopin_op52_bars_155-157.png)"></span><b>Listening to relatives</b><i>Two passes, four words, a record</i></a>
+<a href="tour-chopin.html"><span class="th" style="background-image:url(img/sc_chopin_op32-2_bars_064-066.png)"></span><b>Tour 4</b><i>Too close to Chopin?</i></a>
+</div>
+
+<h2>The pieces used here</h2>
 <ul>
 <li><strong>September</strong>: Tchaikovsky, <em>The Seasons</em> Op. 37a No. 9, a real performance transcribed to MIDI (3:07). A clear A-B-A′, with expert labels for its keys, chords and cadences.</li>
 <li><strong>Generated piece 16</strong> (<code>2-p2_16</code>, 2:15): the model's own. It states one 35-second section three times: A A B A.</li>
 <li><strong>Generated piece 12</strong> (<code>2-p2_12</code>, 3:00): no section returns, but one short idea does.</li>
+<li><strong>Generated piece <code>2-p5_09</code></strong> (2:15), for the melody tools and Tour 4: a piece the project's researcher kept as one of the best, whose opening reminded them of Chopin.</li>
 </ul>
-<p>The zip copy of this guide also holds a <code>projects</code> folder with these three projects. In the Studio use <em>Project, Open project...</em> and choose the <code>project.json</code> inside one of them, or copy the folders beside your other projects.</p>
-<p>Every picture was drawn by the Studio's own code at the Large text size. Click a picture to see it at full size; the numbers on it can be hidden.</p>
+<h2 id="projects">The tours' projects</h2>
+<p>You can follow every tour in the Studio itself. Its projects are zips in a <a href="https://drive.google.com/drive/folders/1SzGEnL2VS_hPqUto02e6lFwpr5lx76xW" target="_blank" rel="noopener">shared Google Drive folder</a>: <code>Mazurka.zip</code> (Tour 1), <code>R2P2N16.zip</code> (Tour 2), <code>R2P2N12.zip</code> (Tour 3) and <code>2-p5_09.zip</code> (Tour 4: the piece, its melody line, its heatmap and its render). Unzip one; then in the Studio use <em>Project, Open project...</em> and choose the <code>project.json</code> inside it, or copy the folder beside your other projects. Each zip has a README with its sources. Tour 1's performance and labels are licensed CC BY-NC-SA 4.0: non-commercial use, with credit.</p>
+<p>The melody searches need the project's library, which is not shared. Tour 4's searches, already run on a transcription of the piece, are in <code>2-p5-09-v3.zip</code>, in a <a href="https://drive.google.com/drive/folders/1E9Hxtf2rtg9fPJaf00oQ-I5Pb00pVnnm" target="_blank" rel="noopener">second folder</a> that opens on request: open it while signed in to Google and press <em>Request access</em>. Its search results hold short note excerpts of library performances, so please keep it to yourself.</p>
+<p>The views were drawn by the Studio's own code at the Large text size. The pictures of the results panel are screenshots of the running program, also at Large. Click a picture to see it at full size; the numbers on it can be hidden.</p>
+<p>The sound examples are short MP3 files that play from a shared Google Drive folder, so they need an internet connection. The generated ones are the model's own output. The reference passages were entered by hand from public-domain printed editions and played by the same piano as the generated piece; they are not recordings of anyone's performance (<a href="credits.html">Credits</a>).</p>
 
 <aside class="note"><strong>Evidence, not verdicts.</strong> The views show evidence. None of them judges a piece, and none of them knows what you like. A clear form and a piece you love are two different things.</aside>
 
 </article>
 <nav class="pn" aria-label="Previous and next page"><span></span><a class="r" href="window.html"><span>Next</span>The window and the mouse</a></nav>
-<footer>Made from MusGenStudio's own drawing code, 23 November 2026. The pictures show the real program's views; the numbers are the program's.</footer>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
 </main>
 <div class="lb" hidden><img alt=""><button type="button">Close</button></div>
 <script src="js/guide.js"></script>

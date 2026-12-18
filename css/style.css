@@ -66,3 +66,13 @@ footer{max-width:74rem;margin:2rem auto 0;color:var(--soft);font-size:.85rem}
 @media (max-width:900px){body{display:block}.menu{display:block;position:fixed;right:1rem;bottom:1rem;z-index:10;font:600 1rem "Segoe UI",sans-serif;padding:.6rem 1rem;border-radius:6px;border:0;background:var(--accent);color:var(--bg)}.side{display:none;position:fixed;inset:0;z-index:9;height:auto}.side.open{display:block}html{font-size:17px}}
 @media print{.side,.menu,.pn,.pinbtn{display:none}body{display:block}.shot,figure{break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* v2: audio examples */
+.clip{display:flex;flex-wrap:wrap;align-items:center;gap:.5em .8em;margin:.5em 0;padding:.45em .7em;border:1px solid var(--line);border-radius:6px;background:var(--panel);max-width:46rem}
+.clip .cl{font-weight:600;min-width:14em}
+.clip iframe{display:block;width:30rem;max-width:100%;height:150px;border:0;border-radius:6px;background:#202124}
+.clip a.file{font-size:.82em;color:var(--soft)}
+.clip .pending{color:var(--soft);font-style:italic}
+.clip a.listen{font-weight:600}
+.pair{display:grid;grid-template-columns:1fr;gap:.3em;margin:1em 0}
+figure.score img{background:#fff}
