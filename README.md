@@ -1,8 +1,10 @@
-# MusGenStudio: a guide to the views and the melody tools
+# MusGenStudio: a guide to the views, the scenes and the melody tools
 
 A picture guide to a personal music analysis workbench. The program is not ready to be given out; the pictures are enough to show what it does. Start at `index.html`.
 
 The second edition (17 December 2026) adds the melody tools: finding a piece's melody line, searching a library of piano performances for melodies like it, and Tour 4, a generated piece that sounded like Chopin. The sound examples play from a shared Google Drive folder, and the tours' projects can be downloaded from another (see *The tours' projects* on the Start page).
+
+The third edition (December 2026) adds *Illustrate*: scenes that play the music as moving light. Its first page is Oscillogram, which shows when a piece is at home, when it leaves, and when it is tense. Its two videos play from the same shared folder.
 
 ## Credits and licences
 
@@ -12,7 +14,7 @@ The second edition (17 December 2026) adds the melody tools: finding a piece's m
 - which took it from Aria-MIDI: Louis Bradshaw and Simon Colton, "Aria-MIDI: A Dataset of Piano MIDI Files for Symbolic Music Modeling", [ICLR 2025](https://openreview.net/forum?id=X5hrhgndxW);
 - the key, chord, phrase and cadence labels: "Pyotr Tchaikovsky – The Seasons (A corpus of annotated scores)", Johannes Hentschel, Yannis Rammos, Markus Neuwirth and Martin Rohrmeier, Digital and Cognitive Musicology Lab, EPFL, [doi:10.5281/zenodo.7473586](https://doi.org/10.5281/zenodo.7473586).
 
-*Changes made:* the performance was rendered as sound with Pianoteq; it and the labels are shown as pictures and measurements, and are in the downloadable Tour 1 project. The September pictures and that project are shared under the same CC BY-NC-SA 4.0 licence, for non-commercial research and education. None of the authors named here endorses this project. Anything will be removed on request.
+*Changes made:* the performance was rendered as sound with Pianoteq; it and the labels are shown as pictures, a video and measurements, and are in the downloadable Tour 1 project. The September pictures and video, and that project, are shared under the same CC BY-NC-SA 4.0 licence, for non-commercial research and education. None of the authors named here endorses this project. Anything will be removed on request.
 
 **The reference passages** in Tour 4 (Chopin's Ballade No. 4, Nocturne Op. 32 No. 2 and Fantaisie-Impromptu, and Adolf Jensen's *Eroticon* Op. 44 No. 2) were entered by hand from public-domain editions found on [IMSLP](https://imslp.org/), engraved with MuseScore and rendered with Pianoteq. They are not recordings of anyone's performance. The editions are listed on the Credits page.
 

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Illustrate: watching the music - MusGenStudio guide</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views, the scenes and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html">The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Illustrate</div><a href="illustrate.html" class=cur aria-current=page>Illustrate: watching the music</a><a href="oscillogram.html">Oscillogram: home and tension</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
+<main>
+<article>
+<h1>Illustrate: watching the music</h1>
+
+<p class="lead">The question: can I <em>see</em> what I am hearing, while I am hearing it?</p>
+<p>The <a href="index.html">views</a> hold a piece still, so that you can study one moment for as long as you like. An <strong>illustration</strong> does the opposite. It plays the piece full screen, and the picture moves with the sound. Sit back and listen with your eyes open.</p>
+<p>All four scenes keep one rule: <strong>every light is measured from the sound or read from the notes.</strong> Nothing is there for decoration, so you may ask of any light what it means.</p>
+
+<h2>Four scenes, four questions</h2>
+<div class="tw"><table><thead><tr><th>Scene</th><th>The question it answers</th><th>What you see</th><th>Key</th></tr></thead><tbody>
+<tr><td><strong><a href="oscillogram.html">Oscillogram</a></strong></td><td>Is the music at home or away? Is it tense? Who carries the sound?</td><td>The melody as a warm thread over a cool accompaniment, each as bright as it is loud.</td><td><kbd>F8</kbd></td></tr>
+<tr><td><strong>Spectral light</strong></td><td>What is in the sound that is not in the notes?</td><td>The piano roll, lit by the measured sound: overtones glow above the notes, and the pedal makes them glow on past their ends.</td><td><kbd>F11</kbd></td></tr>
+<tr><td><strong>Harmony journey</strong></td><td>Where is the harmony now, and where has it been?</td><td>A light that travels over the circle of fifths and leaves a trail.</td><td><kbd>F12</kbd></td></tr>
+<tr><td><strong>Form map</strong></td><td>Have I heard this before?</td><td>The <a href="ssm.html">self-similarity matrix</a>, drawn as the music plays. Stripes appear where harmony returns, and a marker points back to the earlier moment.</td><td><kbd>F9</kbd></td></tr>
+</tbody></table></div>
+<p>Oscillogram has its page now. The other three will get theirs in a later edition.</p>
+
+<h2>To start one</h2>
+<p>Select a piece's MIDI or its render, and choose the scene in the <em>Illustrate</em> menu. The piece must have both notes and sound, and may last up to ten minutes. Oscillogram also needs a <a href="melody.html">melody node</a>; if there is none, the Studio tells you which operation makes it.</p>
+<div class="tw"><table><thead><tr><th>In a scene</th><th></th></tr></thead><tbody>
+<tr><td><kbd>Space</kbd></td><td>Pause and go on</td></tr>
+<tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Five seconds back or forward</td></tr>
+<tr><td><kbd>H</kbd></td><td>Show or hide the caption: what the lights mean, and the time</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Leave</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>F11</kbd> (in the main window)</td><td><em>Export illustration video</em>: the chosen scene with its sound, as an MP4 file that plays without the Studio. Allow several times the length of the music.</td></tr>
+</tbody></table></div>
+<aside class="note"><strong>Evidence, not verdicts.</strong> A scene shows what happens. It does not say whether the music is good, or whether a tension is "right".</aside>
+
+</article>
+<nav class="pn" aria-label="Previous and next page"><a href="ab.html"><span>Previous</span>A/B comparison</a><a class="r" href="oscillogram.html"><span>Next</span>Oscillogram: home and tension</a></nav>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026; third edition, with the Illustrate scenes, December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
+</main>
+<div class="lb" hidden><img alt=""><button type="button">Close</button></div>
+<script src="js/guide.js"></script>
+</body>
+</html>
