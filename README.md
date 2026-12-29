@@ -1,10 +1,12 @@
-# MusGenStudio: a guide to the views, the scenes and the melody tools
+# MusGenStudio: a guide to the views, the plan, the scenes and the melody tools
 
 A picture guide to a personal music analysis workbench. The program is not ready to be given out; the pictures are enough to show what it does. Start at `index.html`.
 
 The second edition (17 December 2026) adds the melody tools: finding a piece's melody line, searching a library of piano performances for melodies like it, and Tour 4, a generated piece that sounded like Chopin. The sound examples play from a shared Google Drive folder, and the tours' projects can be downloaded from another (see *The tours' projects* on the Start page).
 
 The third edition (December 2026) adds *Illustrate*: scenes that play the music as moving light. Oscillogram shows when a piece is at home, when it leaves, and when it is tense; Spectral light shows the overtones and the pedal in the sound itself; Harmony journey shows where the harmony goes; Form map shows what comes back. The videos play from the same shared folder.
+
+The fourth edition (December 2026) adds *The music plan*: what the program has understood of a piece from its notes alone, in words and as lanes, and an honest page on how far to believe it. Oscillogram and Form map show what a plan adds to them, and their pictures are new.
 
 ## Credits and licences
 
@@ -15,6 +17,8 @@ The third edition (December 2026) adds *Illustrate*: scenes that play the music 
 - the key, chord, phrase and cadence labels: "Pyotr Tchaikovsky – The Seasons (A corpus of annotated scores)", Johannes Hentschel, Yannis Rammos, Markus Neuwirth and Martin Rohrmeier, Digital and Cognitive Musicology Lab, EPFL, [doi:10.5281/zenodo.7473586](https://doi.org/10.5281/zenodo.7473586).
 
 *Changes made:* the performance was rendered as sound with Pianoteq; it and the labels are shown as pictures, videos and measurements, and are in the downloadable Tour 1 project. The September pictures and videos, and that project, are shared under the same CC BY-NC-SA 4.0 licence, for non-commercial research and education. None of the authors named here endorses this project. Anything will be removed on request.
+
+**Mozart, Sonata K. 279, first movement.** One picture shows the lanes of the plan that the program read from a transcribed performance in Aria-MIDI (CC BY-NC-SA 4.0). It is compared with the experts' marks of "The Annotated Mozart Sonatas: Score, Harmony, and Cadence", Johannes Hentschel, Markus Neuwirth and Martin Rohrmeier, 2021, [doi:10.5334/tismir.63](https://doi.org/10.5334/tismir.63) (CC BY-NC-SA 4.0). The picture is shared under the same licence. The performance is neither shown nor heard.
 
 **The reference passages** in Tour 4 (Chopin's Ballade No. 4, Nocturne Op. 32 No. 2 and Fantaisie-Impromptu, and Adolf Jensen's *Eroticon* Op. 44 No. 2) were entered by hand from public-domain editions found on [IMSLP](https://imslp.org/), engraved with MuseScore and rendered with Pianoteq. They are not recordings of anyone's performance. The editions are listed on the Credits page.
 

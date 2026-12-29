@@ -8,7 +8,7 @@
 </head>
 <body>
 <button class="menu" type="button" aria-label="Show or hide the page list">Pages</button>
-<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views, the scenes and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html" class=cur aria-current=page>The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="plan.html">Plan lane</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">Illustrate</div><a href="illustrate.html">Illustrate: watching the music</a><a href="oscillogram.html">Oscillogram: home and tension</a><a href="spectral-light.html">Spectral light: what the notes leave out</a><a href="harmony-journey.html">Harmony journey: where the harmony goes</a><a href="form-map.html">Form map: have I heard this before?</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
+<aside class="side"><a class="brand" href="index.html">MusGenStudio<br><em>a guide to the views, the plan, the scenes and the melody tools</em></a><nav aria-label="Pages"><div class="ng"><div class="nh">Start</div><a href="index.html">Start here</a><a href="window.html" class=cur aria-current=page>The window and the mouse</a></div><div class="ng"><div class="nh">Views</div><a href="roll.html">Piano roll and lanes</a><a href="sound.html">Spectrogram and chromagram</a><a href="raw.html">Raw aspect</a><a href="ssm.html">Self-similarity matrix</a><a href="scape.html">Scape plot and thumbnail</a><a href="novelty.html">Novelty</a><a href="stack.html">Aspect stack</a><a href="ab.html">A/B comparison</a></div><div class="ng"><div class="nh">The music plan</div><a href="plan.html">The plan: what the program has understood</a><a href="plan-trust.html">How far to believe a plan</a><a href="plan-labels.html">An expert’s marks in the lanes</a></div><div class="ng"><div class="nh">Illustrate</div><a href="illustrate.html">Illustrate: watching the music</a><a href="oscillogram.html">Oscillogram: home and tension</a><a href="spectral-light.html">Spectral light: what the notes leave out</a><a href="harmony-journey.html">Harmony journey: where the harmony goes</a><a href="form-map.html">Form map: have I heard this before?</a></div><div class="ng"><div class="nh">Melody and relatives</div><a href="melody.html">The melody line</a><a href="relatives.html">Find melodic relatives and Focused search</a><a href="tier2.html">Tier 2 and the rankings</a><a href="heatmap.html">The composer heatmap</a><a href="listening.html">Listening to relatives</a></div><div class="ng"><div class="nh">Tours</div><a href="tour-september.html">Tour 1: a real piece</a><a href="tour-generated.html">Tour 2: a generated piece</a><a href="tour-motif.html">Tour 3: only a motif returns</a><a href="tour-chopin.html">Tour 4: too close to Chopin?</a></div><div class="ng"><div class="nh">Reference</div><a href="lines.html">Every line, dot and colour</a><a href="pitfalls.html">How the views can mislead</a><a href="glossary.html">Words</a><a href="reading.html">Read more</a><a href="credits.html">Credits</a></div></nav></aside>
 <main>
 <article>
 <h1>The window and the mouse</h1>
@@ -19,7 +19,7 @@
 <h2>Keys</h2>
 <p>Every key the program has, in one table (read from the program's code, December 2026).</p>
 <div class="tw"><table><thead><tr><th>Where</th><th>Key</th><th>What it does</th></tr></thead><tbody>
-<tr><td rowspan="10">Main window</td><td><kbd>Space</kbd></td><td>Play or pause</td></tr>
+<tr><td rowspan="11">Main window</td><td><kbd>Space</kbd></td><td>Play or pause</td></tr>
 <tr><td><kbd>S</kbd> <kbd>C</kbd></td><td>Spectrogram, chromagram (on an audio node)</td></tr>
 <tr><td><kbd>R</kbd> <kbd>M</kbd> <kbd>T</kbd> <kbd>N</kbd></td><td>Raw aspect, self-similarity matrix, scape plot, novelty: all four follow the Aspect box</td></tr>
 <tr><td><kbd>K</kbd></td><td>Aspect stack: all aspects at once</td></tr>
@@ -27,11 +27,13 @@
 <tr><td><kbd>L</kbd></td><td>Melody overlay on or off (on a MIDI node that has a melody node)</td></tr>
 <tr><td><kbd>Tab</kbd></td><td>In A/B: switch to the other piece at the same moment</td></tr>
 <tr><td><kbd>A</kbd> <kbd>B</kbd></td><td>In A/B: switch to piece A, or to piece B</td></tr>
+<tr><td><kbd>F8</kbd> or <kbd>E</kbd></td><td><em>Explore</em>: the piece in Oscillogram. What it lacks, the melody line and the <a href="plan.html">plan</a>, is made for you</td></tr>
 <tr><td><kbd>F8</kbd> <kbd>F9</kbd> <kbd>F11</kbd> <kbd>F12</kbd></td><td>Play an <a href="illustrate.html">illustration</a>: Oscillogram, Form map, Spectral light, Harmony journey</td></tr>
 <tr><td><kbd>Ctrl</kbd>+<kbd>F11</kbd></td><td>Export an illustration as a video</td></tr>
-<tr><td rowspan="4">Illustration</td><td><kbd>Space</kbd></td><td>Pause and go on</td></tr>
+<tr><td rowspan="5">Illustration</td><td><kbd>Space</kbd></td><td>Pause and go on</td></tr>
 <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Five seconds back or forward</td></tr>
 <tr><td><kbd>H</kbd></td><td>Caption on or off</td></tr>
+<tr><td><kbd>S</kbd></td><td>Half speed, at the same pitch, and back. The button ½ does the same for everything you play</td></tr>
 <tr><td><kbd>Esc</kbd></td><td>Leave</td></tr>
 <tr><td rowspan="6">Results panel of a melody search</td><td><kbd>Space</kbd></td><td>Play A then B; press again to stop</td></tr>
 <tr><td><kbd>A</kbd> <kbd>B</kbd></td><td>Play only A (your passage), or only B (the match)</td></tr>
@@ -75,7 +77,7 @@
 
 </article>
 <nav class="pn" aria-label="Previous and next page"><a href="index.html"><span>Previous</span>Start here</a><a class="r" href="roll.html"><span>Next</span>Piano roll and lanes</a></nav>
-<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026; third edition, with the four Illustrate scenes, December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
+<footer>Made from MusGenStudio's own drawing code, 23 November 2026; second edition, with the melody tools, 17 December 2026; third edition, with the four Illustrate scenes, and fourth, with the music plan, December 2026. The pictures show the real program's views and panels; the numbers are the program's.</footer>
 </main>
 <div class="lb" hidden><img alt=""><button type="button">Close</button></div>
 <script src="js/guide.js"></script>
